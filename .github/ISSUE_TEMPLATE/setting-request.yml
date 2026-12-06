@@ -1,0 +1,19 @@
+name: Setting / Config Request
+description: Usulkan perubahan konfigurasi default YOSBR agar lebih optimal di Android.
+title: "[Config]: "
+labels: ["config"]
+body:
+  - type: input
+    id: config_file
+    attributes:
+      label: File Config / Mod Terkait
+      placeholder: "Contoh: options.txt atau sodium-options.json"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Perubahan yang Diusulkan & Alasannya
+      description: Jelaskan nilai lama, nilai baru, dan dampaknya di HP.
+    validations:
+      required: true

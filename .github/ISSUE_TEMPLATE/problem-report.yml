@@ -1,0 +1,58 @@
+name: Problem Report (Crash / Bug)
+description: Laporkan crash, glitch visual, atau masalah performa di launcher Android.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: ao_version
+    attributes:
+      label: Versi Android Optimized & Minecraft
+      placeholder: "Contoh: 4.0.0 (1.18.2)"
+    validations:
+      required: true
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher Android
+      options:
+        - Zalith Launcher
+        - Fold Craft Launcher (FCL)
+        - PojavLauncher
+        - MojoLauncher
+        - Lainnya
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer
+      options:
+        - MobileGlues
+        - Zink
+        - GL4ES
+        - Angle
+        - Lainnya / Tidak tahu
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / Chipset (SoC) & RAM
+      placeholder: "Contoh: Snapdragon 7+ Gen 2, 8GB RAM"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi Masalah
+      description: Jelaskan apa yang terjadi dan langkah untuk mengulanginya.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log (latest.log / crash report)
+      description: Tempel isi latest.log atau crash report (atau link pastebin/mclo.gs).
+      render: text
+    validations:
+      required: false

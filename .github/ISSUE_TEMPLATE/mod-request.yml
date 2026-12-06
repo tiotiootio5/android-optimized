@@ -1,0 +1,28 @@
+name: Mod Request
+description: Usulkan mod baru untuk ditambahkan ke Android Optimized.
+title: "[Mod]: "
+labels: ["mod-request"]
+body:
+  - type: input
+    id: mod_name
+    attributes:
+      label: Nama Mod & Link Modrinth/CurseForge
+      placeholder: "Contoh: BadOptimizations - https://modrinth.com/mod/badoptimizations"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Alasan Penambahan
+      description: Jelaskan manfaatnya (FPS, RAM, bugfix, atau kompatibilitas Android).
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pemeriksaan Awal
+      options:
+        - label: Mod mendukung Fabric (bukan hanya Forge/NeoForge)
+          required: true
+        - label: Mod tidak memerlukan native library desktop (Windows/Linux only)
+          required: true
