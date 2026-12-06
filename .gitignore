@@ -1,0 +1,12 @@
+# Build outputs
+*.mrpack
+dist/
+build/
+.packwiz/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

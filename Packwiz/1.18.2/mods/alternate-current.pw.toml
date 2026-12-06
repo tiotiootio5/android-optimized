@@ -1,0 +1,13 @@
+name = "Alternate Current"
+filename = "alternate-current-mc1.18-1.9.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r0v8vy1s/versions/bCj5orh2/alternate-current-mc1.18-1.9.0.jar"
+hash-format = "sha512"
+hash = "df8abeacabcb0c93d61e84414b9e105f1f1d16124f2d72c86cbbc71450c90580fdd90aeccfd0ed56198b64ab40dbf7f3e56bd70b644009a3bf1a2136addaff46"
+
+[update]
+[update.modrinth]
+mod-id = "r0v8vy1s"
+version = "bCj5orh2"

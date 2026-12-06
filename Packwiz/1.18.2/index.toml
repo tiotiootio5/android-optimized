@@ -1,0 +1,258 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/yosbr/config/c2me.toml"
+hash = "147f63a13f5dca84e3c6cfa2233206679f36a7488d8f67b9906aafcce9908bf0"
+
+[[files]]
+file = "config/yosbr/config/cull-less-leaves.toml"
+hash = "9b57eef0e42480dce089fa06097d0c960ca47ef64bc1b489ceb71713975cdf58"
+
+[[files]]
+file = "config/yosbr/config/debugify-descriptions.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/yosbr/config/debugify.json"
+hash = "a8f596768d3e5a522fa93cacc5059b74ef56c5286ef5f3290e0dfee80dcd1bce"
+
+[[files]]
+file = "config/yosbr/config/enhanced_bes.properties"
+hash = "cfc9f0554779a99515dc9a7e3cf6f9e439c9f350223b2f7d366c62d1ef3ba561"
+
+[[files]]
+file = "config/yosbr/config/entityculling.json"
+hash = "d67dde9a8b6904d561fb33eec391c98fc7ca3202a285549540ead90d24e2b098"
+
+[[files]]
+file = "config/yosbr/config/indium-renderer.properties"
+hash = "2f03dcfb82db2ce13630379c9c7687f322f648ea9897bc527ff6844e37f1eb8e"
+
+[[files]]
+file = "config/yosbr/config/iris.properties"
+hash = "c4fe7ba5ae29dd84607d205f919955753678a6cadba90a1c19612276b43dadda"
+
+[[files]]
+file = "config/yosbr/config/isxander-main-menu-credits.json"
+hash = "1efe13bc13d3f340b53587c8b2511d6e92698ef6ab1ee29ad77d0e71fa00e34f"
+
+[[files]]
+file = "config/yosbr/config/midnightcontrols.json"
+hash = "50db6e124853c01da6a25026d24164733649db5b6e7510d167bc9775d09d5bdd"
+
+[[files]]
+file = "config/yosbr/config/modernfix-mixins.properties"
+hash = "abfec7ee2dce1889daf918ef095bb5cc730422ce6e4eaffdd8b63527a91384a5"
+
+[[files]]
+file = "config/yosbr/config/modmenu.json"
+hash = "de75bc94e67a7a116b3307cd4a33bfffb85677a5d2974d6a631a099d9aec5b31"
+
+[[files]]
+file = "config/yosbr/config/moreculling.toml"
+hash = "131dc3d6b5f880b3a7d57388fc1431025fb1b5e4ae42f93574f00f5bc011c7f5"
+
+[[files]]
+file = "config/yosbr/config/rrp.properties"
+hash = "eb545f600052d6fccfba7ecbdc2ee189697d54ed513dbd6864e4e428f167402a"
+
+[[files]]
+file = "config/yosbr/config/smoothboot.json"
+hash = "13adf3549785701992221a3f61ee8753f470de276e45d9ddad2ee0e346a1a2ba"
+
+[[files]]
+file = "config/yosbr/config/sodium-options.json"
+hash = "025fc4ce75aaee6f1dafdf6f4e6b5f75b883ffb4a972904dddf7fd300d1062b8"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "240936c1d5fc5c2e2d191a3a0c491fdaa472a9b8892ed609ad888fab3f9c11d7"
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "9854f696c131ad36e181af653bb40715bae33dbeb56e6cbe3d3261bd4773c9a3"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "ed1df535cb863c20c5b5961ea4c8bf07bdc3d5590957aed023bf9c0a671fa65d"
+metafile = true
+
+[[files]]
+file = "mods/capes.pw.toml"
+hash = "44d1193a481e30a110f7c44e0c9bfdb8083eda5097bec5474163bdc52b23eba4"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "379c3cfb0a775914a1a66917f710cbfa3baa3e62cade49b5ce9bef55d158a4a6"
+metafile = true
+
+[[files]]
+file = "mods/cull-less-leaves.pw.toml"
+hash = "41a00f8f5d8c4a90c946d0f6d3ba2eaece0c544682d4a382bff636ae5be9c0fb"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "6762e382538a59a298b9c5041638d9d70b06f854af2fb3500cf703669f487b66"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "7d163f01dac055171becfa0af4ceb06720863c80286cf7eaddc2ddc1dd6fb0b1"
+metafile = true
+
+[[files]]
+file = "mods/ebe.pw.toml"
+hash = "0eb80e5eab074d997b644663fe4aa11516fc274722d188b843308da8f6474701"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "ec6d0bc25af0056fc407f8378a514d3c037561333b51699569e857d71bb24855"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "6b8bdb0032798b056e4850fc662382a58fcec305006db995596306f70fc5f145"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/fabrishot.pw.toml"
+hash = "c0250bb4af22f013ab29f54cbf2ef607236437a1196464ab5af53c525f051bb1"
+metafile = true
+
+[[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "71ec5377c7ca94f40441d3353d4f4bce33b4464bb2bfe957f1a1820b4d88984f"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "07f15bd07ec3c70f2196cb30c0cdcba681eb7afdc6489d0530826593d0dafb87"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "bdc937c2e64183c9893325e23188192c1197bb57eba15949161e56df0a9ae124"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "d67eafbe55c4a3271cdc5d37b0c6dfe37f405accdd2b2a81691ee337116a829f"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "c190ec4b8386df056c909697113227e4a75923121405829b94b734f233c12243"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "f32334a0f1e7f536e5a1e1a3cdf0e5d96aa6e5d0a1a9dc895fefde00b1e3ada6"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "d609573e65a0c0417060648951d396133b295f172fa8f21ce6566d66d27e8320"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "876e6a0eaa23049977d243d117ba49dd0a8c4f0e304b966a64c409f311cba564"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "809e6c0e0db1bed5c31416f55826d30efd48a2e41a3c6a17b3faab3b71c503b3"
+metafile = true
+
+[[files]]
+file = "mods/main-menu-credits.pw.toml"
+hash = "4630ee658a1c56b8a1df15e97962db957b8ee3595fc30e6ae04729fe63c00457"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix.pw.toml"
+hash = "ede2f61d6b592f44294fa8790c2f050729c487aa86aba09034f2ef30d45e0e93"
+metafile = true
+
+[[files]]
+file = "mods/midnightcontrols.pw.toml"
+hash = "2194f5d7b5e15d66eadeb56952c8614276c61dbbbfb048b4ffa1ffd32cd13e44"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace.pw.toml"
+hash = "6cd55df8041a48cb7f5f95ea4520f5ed59064e71ff9dab8b0e02bb922b68c9cb"
+metafile = true
+
+[[files]]
+file = "mods/modelfix.pw.toml"
+hash = "d99d85da5e60df5e8a0ca1d630da146b858be34206d39cdd00c30053c4e08f5e"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "5cf337b85313248799711185282d734c1e525dab914e2ba6edb2d4ea020b906e"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "df60e11c24d37f579ce2f3925a91c4c94d191099495d9f5bdc3c8fce0ac93a5a"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "ae90e53681efd54b374f76c267b23865a34a7a08e9343b784403e36140617795"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "3697b98974ed9d6f0f8f86734d80d612bfca512bcfc93be8b4a43c8f2fa3c918"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "46205f112b6af894a1d88e9e2fc33c360019c6d6513ac659aa78866ea8ec348a"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "c6e4a9c612e7dd473f07132f041c14ce0ef5c7800308f11f703a48fb9c15664b"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "9c2449646a3db96c53e0baf05cadd060eb99edcd40ac3a08f9b3a350d903c4eb"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "0c83c344046d0b96fd7dcd9e5c98c44caa3d307126d502f202dba50855304fb9"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "2ddb145275ccfb4425411eb127a84e6c4de03b279e1db8fc79b006755aa65bce"
+metafile = true
+
+[[files]]
+file = "mods/tooltipfix.pw.toml"
+hash = "a991f3c5c1001e4eb4d2d576167f4818fa5d35458960f4f899a215c187a40d46"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "649c259a4777ba1b544b69d04a79f2b1b0e1a3c520033cc86a3c14d5fa53564a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "18070d1181fd7b88d9c640022bef3f940fe08430c11f3f5fa494b02734b455f3"
