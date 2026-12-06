@@ -252,7 +252,3 @@ metafile = true
 file = "mods/yosbr.pw.toml"
 hash = "649c259a4777ba1b544b69d04a79f2b1b0e1a3c520033cc86a3c14d5fa53564a"
 metafile = true
-
-[[files]]
-file = "resourcepacks/Mod Menu Helper.zip"
-hash = "18070d1181fd7b88d9c640022bef3f940fe08430c11f3f5fa494b02734b455f3"

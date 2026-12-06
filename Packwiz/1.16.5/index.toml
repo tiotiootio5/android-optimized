@@ -226,7 +226,3 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "bbdd847a96e4746c4e227a40a04c67d158e9b3d49ea76bdf6c42c219bde1c5a8"
-
-[[files]]
-file = "resourcepacks/AO Helper.zip"
-hash = "c63628a54fc923d40a76761286680e78ce90d158643d6d6675bc79ceb8dcb9fe"
