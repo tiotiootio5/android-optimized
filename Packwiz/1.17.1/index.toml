@@ -1,0 +1,136 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "ac7cb4e4f879a5bfa95bccd2b70febd16e63c2a0393e753bdc8b0a43337976d3"
+metafile = true
+
+[[files]]
+file = "mods/c2me.pw.toml"
+hash = "89eca7265c03fef1f9bb48a8b32424be33cc8846b51434067071c5d2a87cf262"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "8da91abfe1ef5e914741e3dd082e00cb4c2f9adfad7e7016c388f5d092240d92"
+metafile = true
+
+[[files]]
+file = "mods/cullleaves.pw.toml"
+hash = "9072812c6634866bafb8661a60f530317bc0e5bbb8e7c145d02364d271f918f8"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "654694b2c854d69408a27a72beaa90b9fb789fbfd9be72c98e77389e860ac53f"
+metafile = true
+
+[[files]]
+file = "mods/enhancedblockentities.pw.toml"
+hash = "285bbb66362f0143bf09c9ec0c538ed4ce1e1ae0d0b7dcf58b32a9675c989e30"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "9c85f37e60bb7a9d9d234614bf5c4d218a8c51bc9ac9afa6cf65c7b4b1f1d097"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f368bce3be21fcd615667ffad41fc457077bbe07f98efb44d94863ceff3141ee"
+metafile = true
+
+[[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "fb7bfc7beb83d0e19389710af747d390c62a229a96d8470d693b6a2fb3a58053"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "9144dbbc1226fbbc259ea7d9ddbb806d34d0a8e77f83f72e4b761df27eeed8cc"
+metafile = true
+
+[[files]]
+file = "mods/hydrogen.pw.toml"
+hash = "fa33678f37d603f59e9f9d770632950142f9b0f617e561ddcdc05a7f402a7564"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "68e0dd058d4bf865a84ede73b442fc22c29c5637a17f71806f9911a5c1871d80"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "66ed70be2f76ecd61277e7c1d61053cb5a41c05548ea527d621b2722aaf23dad"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "0c5e4f16fbdd9cc0e5e7f423892d5dea567d8c0b232bc60632e86cd1be973538"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "076f845267dfdc60aaff48a4d312e45f1af25744d359d8a4b170660021e01431"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "3c07a0581a3e0b2a3844b1ce1c635af2210ff1802db6511395b2f39719a572b9"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix.pw.toml"
+hash = "5aea431815aa58ef91fa754188252d83ec17f9b4e7c74de881879b71c8d46bdf"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace.pw.toml"
+hash = "a9e625761a8b57bcbc9bd85a3ddac7fac330f2bb2870a63ea79eb318689eab82"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "6b8269e13fe699fc5b5ec951f6114c6e381ba7fd21ff30d6523710ccd69756f6"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks.pw.toml"
+hash = "612f2a73ba0358597f2d01ad7f1100a0c13bc9071c61b0c6b32489ef1464aa48"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "2896b2bb421433b396b74c9556ea5af9723dce0cb541808b6b2654d0862b4d58"
+metafile = true
+
+[[files]]
+file = "mods/smoothboot.pw.toml"
+hash = "00c314e1bca3018c9e3a039d89dc148a0dec315b862c87760cfb6289d145bf40"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "24f6163fac18e164e40d08d43a79f3d8f26f29bc54b47ed0dd4b746696689ace"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "00e2df7451b7c3a93ba69729c39195c22080bea990cc73494d3054f1c6e37579"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "f652698f6b4c23897b7c06ef863abb7e0d3a0e1cd785bbc25e957841f6538448"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "1eae1e3e6648fb33f49c64426d61177737b30ad45b71c3ea07bd0cfcaec62fbb"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "6c536daf2d0ef2cc8f6412800f5be8ed7acc30a79effe5304f65ad5f46d2225c"
+metafile = true

@@ -1,0 +1,13 @@
+name = "sodium-shadowy-path-blocks"
+filename = "sodium-shadowy-path-blocks-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EIa1eiMm/versions/2.0.1/sodium-shadowy-path-blocks-2.0.1.jar"
+hash-format = "sha512"
+hash = "1f6750da2f433281357fd40f0d0c499fc13ef7af606203ed2e89d6e80a1875a9929e0241d9c020123b82627e3d2f3450223a2314ec53a16da775df8518b40c99"
+
+[update]
+[update.modrinth]
+mod-id = "EIa1eiMm"
+version = "2.0.1"

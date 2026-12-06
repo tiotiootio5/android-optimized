@@ -1,0 +1,146 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "4bdfba297c0defe39c2e0780e7c70788dafd2ae82aee0ee7a2efcbbaacb9c1d2"
+metafile = true
+
+[[files]]
+file = "mods/c2me.pw.toml"
+hash = "3b3be67e1c91d0b05e81645f1efabe54130fc79101cc6f8e3be27ae94712323b"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "0bb8d4a6dab541989590d04af763e4eaba57127183e6da046711b0abe77d3622"
+metafile = true
+
+[[files]]
+file = "mods/cullleaves.pw.toml"
+hash = "9072812c6634866bafb8661a60f530317bc0e5bbb8e7c145d02364d271f918f8"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ea79379b02ca08e35b9979312b0c9602638d535ed41136cf5c504f55efd655f0"
+metafile = true
+
+[[files]]
+file = "mods/enhancedblockentities.pw.toml"
+hash = "d3b9d8da4b19de938742ac73e72d44761c809e99818a82c38f86091dc3e9b1fb"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "4e8823aa010d9957c56027ac7518cc5e02e300f1363bbfc6ee4099c7fd53ddd4"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "c256c432937db24e527e96933552da1ed4fa9219195e5f5b1dfbdfb0881d4388"
+metafile = true
+
+[[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "3d20c268edcd9b7ed4703df07711d790cbd67f3eebd7eab2ffb272ec0e613d44"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "1358919bcbbcb301cfc4cf7db88e44732b02e587fd2568b7bdee494c5b1f2cd8"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "0e77b7a4acd8ebd3ff4745eae913a9180089cc1d4b778ec826c27bac36f4704a"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "598a33333678a32d79e0ecd9f35a27bf57e3ad9c2794e6a6ddf22456b28e30b3"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "d09d07c902acba44899fa490edca88ff4c767d2cc8e1ae54d8ed7ee1a6dc5b44"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "503dce40d0c1d3fd13ceb78554ffe08d2b76cc224c01089cdbcd58d6e572f58d"
+metafile = true
+
+[[files]]
+file = "mods/lazydfu.pw.toml"
+hash = "d0a3b07f3c5b6ee932153ae8ae19a4fbdb4bee5d68a8d343e09d5e7fe036a631"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "00c029797293df4beda4680042cedc28aa4e43fe3ca9fe745d9dcfdcc96d54ac"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix.pw.toml"
+hash = "5aea431815aa58ef91fa754188252d83ec17f9b4e7c74de881879b71c8d46bdf"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace.pw.toml"
+hash = "a9e625761a8b57bcbc9bd85a3ddac7fac330f2bb2870a63ea79eb318689eab82"
+metafile = true
+
+[[files]]
+file = "mods/modelfix.pw.toml"
+hash = "8643e3a7664e3638b2b753b74d88b4ab6e7b32ddb8701adc103e712f70799f00"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "9a92302bcceba1644c1d443173a825d80a752deb2e16f5556929525e299ee54e"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "14b9ceb000432d66cd1bff30cdc7411158fa829de19f88cea9da2e1555bbbef1"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks.pw.toml"
+hash = "74ebadab0e67dfa97cfd7fc77d911e2f5ebe309965793e47fbfdd5394494011e"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "ff7ea31c03e28eca323f3f3d41f0f7b435fb2483671bc0592b0a153a7090fe70"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "d9572a84c518844c0ea1680b2e6a43ac46090666cc0b4a15e78e072eb2d210d7"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "00e2df7451b7c3a93ba69729c39195c22080bea990cc73494d3054f1c6e37579"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "f64293938e9bdd5116105bd9044b94e162939894dc528ed4981dd952b10ef811"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "76caad6b2e27b19d60b1280345bdae7c968c805ada4d8ea1d2191b2948dc37bd"
+metafile = true
+
+[[files]]
+file = "mods/tooltipfix.pw.toml"
+hash = "6445fb84f3f88d5f3df09097de9edd0e29c14178a4a08b770b0449974815f7d8"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "6c536daf2d0ef2cc8f6412800f5be8ed7acc30a79effe5304f65ad5f46d2225c"
+metafile = true

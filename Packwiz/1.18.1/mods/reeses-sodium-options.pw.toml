@@ -1,0 +1,13 @@
+name = "reeses-sodium-options"
+filename = "reeses_sodium_options-1.4.9+mc1.18.2-build.66.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/hl16W0ql/reeses_sodium_options-1.4.9%2Bmc1.18.2-build.66.jar"
+hash-format = "sha512"
+hash = "065ddeb036b9bc6f2134602e295914adf9f2aee315e2431b4ad2ddd1819a76c82f23507a81bd6b8c736cdd8d521b9844e0b1c7bd506a46938bfe5464338b9abb"
+
+[update]
+[update.modrinth]
+mod-id = "Bh37bMuy"
+version = "hl16W0ql"

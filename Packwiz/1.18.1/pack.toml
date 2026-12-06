@@ -1,0 +1,13 @@
+name = "Android Optimized"
+author = "tionoob19"
+version = "3.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8a3cc11e15a9c7abce4bc72fc04a275bb7ecc84964664a71d1bfbbe7c4aba42a"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.18.1"

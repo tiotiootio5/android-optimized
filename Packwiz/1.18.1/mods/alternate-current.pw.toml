@@ -1,0 +1,13 @@
+name = "alternate-current"
+filename = "alternate-current-mc1.18-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r0v8vy1s/versions/jYQUIR7B/alternate-current-mc1.18-1.7.0.jar"
+hash-format = "sha512"
+hash = "3cb416fcf105cf58d540be92e3ceefc72998cb2111684523df597b3580e7af59e6bc447dca3a266c64c7d1f690aab5a0a3aa3f12b14eecffecbe7b9d6074be39"
+
+[update]
+[update.modrinth]
+mod-id = "r0v8vy1s"
+version = "jYQUIR7B"

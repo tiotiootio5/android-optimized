@@ -1,0 +1,13 @@
+name = "alternate-current"
+filename = "alternate-current-mc1.17-1.9.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r0v8vy1s/versions/656EAlsi/alternate-current-mc1.17-1.9.0.jar"
+hash-format = "sha512"
+hash = "ffdc7c68093984e9ea08a61df6ed18e620be401252a077c6048dbd48859bfe3ceffb8d185f3d6e5c759741e213379170a9356003fc4612bd6eb41806199c26b8"
+
+[update]
+[update.modrinth]
+mod-id = "r0v8vy1s"
+version = "656EAlsi"
