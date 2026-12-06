@@ -1,0 +1,8 @@
+{
+  "_license": "AO Certified",
+  "states": {
+    "unplugged": {
+      "frame_rate_target": 60
+    }
+  }
+}

@@ -1,6 +1,98 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/MouseTweaks.cfg"
+hash = "1cc36b3906c1e7ecf70298fd18cb1358018353a957513127063598b1debf7915"
+
+[[files]]
+file = "config/c2me-compat.toml"
+hash = "20d3bdbdd6e15470950ef719255ddf9730126a847b7df258c505328c9b15fc0f"
+
+[[files]]
+file = "config/c2me.toml"
+hash = "89891bb2022a0986f0439320a96437e7e24323016053f448b1efd2457a18fb6d"
+
+[[files]]
+file = "config/cullleaves.json"
+hash = "ccad4937e0cae6db574cefe599d264545e2ccdf55b4501672d042adc44e94b74"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "c39b70894d8ca30decd6fafca5fb61cd6162d467e99be101c2475a18160d9abd"
+
+[[files]]
+file = "config/enhanced_bes.properties"
+hash = "dfb5d66a461b5ced101a512807820e082df686a1af643ff99e5f9d83de444afb"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "ae2e7f4172dbd0f7db69d8ac4f0ee0eb93b1d6d639c5c848db1742ccf4f18131"
+
+[[files]]
+file = "config/fabric/indigo-renderer.properties"
+hash = "3e9c663cc1cf11dcfed39cd60eebe8376b926e9b6c3b32b07e7dfa62f4842f05"
+
+[[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "0b52a25551bacbf6278e4c8c0627708d099f9b204dbebb9513a8a53c8f9e223e"
+
+[[files]]
+file = "config/indium-renderer.properties"
+hash = "bd2c223853160945563914428b0cb3faf60710c670c3678950109278ab0febe7"
+
+[[files]]
+file = "config/iris.properties"
+hash = "dabdd8163da35011eac08b5b2423ea36a6c36df537757a6b256940d0e901a9af"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "d0495656e747ba3036e52de5abf782408c1bd8167a8123a72e9cebfde026239e"
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "94211a5c3c974beedb5ec4ecacbc4a134b90fdd27d45999b5150f6a3be6cbe8d"
+
+[[files]]
+file = "config/modmenu.json"
+hash = "03be04c17fef0998538b5006043c8b6d0bde740ece2c3dc1143968e1dc663f85"
+
+[[files]]
+file = "config/rrp.properties"
+hash = "c2f310166e91eba3d9917f1fa4ecea2156fcbef0d16dfe741dfc034596a0f8f0"
+
+[[files]]
+file = "config/smoothboot.json"
+hash = "1963e757c232e510b706934148e515c0232dd2f493ce5715fab7bf2dd155ade8"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "e5a8bcf853a96d3103658d348c969192ffdb94e6b5830e75d1d7ffc663d5536e"
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "769e42383d70abf8325ef6861c429c1293a109aaa9bb813e04736766cfac7471"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "808c80af42309ca8404494053953a712d4254fc9694d35c1d048ce79967ee800"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "38e731c87b74eb0a5d6b1201fe6374b82e4c94bcf3ff7771d77c6d2baf5b0fa5"
+
+[[files]]
+file = "config/sodium-shadowy-path-blocks-options.json"
+hash = "fd6ecf0a11d692808d64bd79b2b5583ca60c4bc195c93a9f5637f583881dc661"
+
+[[files]]
+file = "config/splash.properties"
+hash = "3fc64a1e234a8cbdec3149690c21f8a25435c93602df009f61912b7e355924e5"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "ac7cb4e4f879a5bfa95bccd2b70febd16e63c2a0393e753bdc8b0a43337976d3"
 metafile = true
@@ -134,3 +226,11 @@ metafile = true
 file = "mods/yosbr.pw.toml"
 hash = "6c536daf2d0ef2cc8f6412800f5be8ed7acc30a79effe5304f65ad5f46d2225c"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "0ca89f7702fbb92a4aec92d28f111e47d918d367df5a55c5e3ee549feb3388a7"
+
+[[files]]
+file = "resourcepacks/AO Helper.zip"
+hash = "a6d3b0a5ae80acf3a9203e543ce3810e11b3c8871cc9bf9d8bfe02a735797192"

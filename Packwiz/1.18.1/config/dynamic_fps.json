@@ -1,0 +1,5 @@
+{
+  "background_fps": 10,
+  "minimized_fps": 5,
+  "unfocused_fps": 20
+}

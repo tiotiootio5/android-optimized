@@ -1,0 +1,15 @@
+{
+  "_license": "AO Certified",
+  "battery_tracker": {
+    "enabled": true,
+    "switch_states": true
+  },
+  "states": {
+    "unfocused": {
+      "frame_rate_target": 20
+    },
+    "unplugged": {
+      "frame_rate_target": 30
+    }
+  }
+}
